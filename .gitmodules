@@ -1,0 +1,9 @@
+[submodule "Config_Server"]
+	path = Config_Server
+	url = https://github.com/NethmiDN/Config_Server.git
+[submodule "Eureka_Server"]
+	path = Eureka_Server
+	url = https://github.com/NethmiDN/Eureka_Server.git
+[submodule "API_Gateway"]
+	path = API_Gateway
+	url = https://github.com/NethmiDN/API_Gateway.git
